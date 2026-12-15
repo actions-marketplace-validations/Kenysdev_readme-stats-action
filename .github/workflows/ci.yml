@@ -16,7 +16,7 @@ jobs:
     name: Lint, test and build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
       # Third-party action: pinned to a commit. The pnpm version comes from "packageManager" in package.json.
@@ -37,7 +37,7 @@ jobs:
     name: Run the action (dry run)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
       - uses: ./
